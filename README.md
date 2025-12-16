@@ -1,1 +1,3 @@
 # demo-one
+
+print("hello")
